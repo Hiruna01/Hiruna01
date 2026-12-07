@@ -40,18 +40,21 @@ I design and build AI and machine learning systems, from data pipelines and pred
       <a href="https://mainten-x-gray.vercel.app"><img src="https://img.shields.io/badge/Live%20demo-334155?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
     </td>
   </tr>
+</table>
+
+<table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/Hiruna01/Tutor-agent-">TutorAgent</a></h3>
-      <p>Multi-agent study companion that teaches from your own notes, labels every source, quizzes you, and re-teaches your weakest concept.</p>
-      <p><code>Python</code> <code>Google ADK</code> <code>Gemini</code> <code>React</code></p>
-      <a href="https://tutor-agent-one.vercel.app"><img src="https://img.shields.io/badge/Live%20demo-334155?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
+      <h3>🔍 <a href="https://github.com/Hiruna01/glassbox-rag">RAG Glassbox</a></h3>
+      <p>Interactive app that opens up the RAG pipeline: watch a document get chunked, embedded, retrieved and answered, with every stage inspectable and tunable.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>transformers.js</code> <code>UMAP</code> <code>OpenRouter</code></p>
+      <a href="https://github.com/Hiruna01/glassbox-rag"><img src="https://img.shields.io/badge/Source-334155?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/Hiruna01/ShopSense_Project">ShopSense AI</a></h3>
-      <p>Retail intelligence dashboard that segments customers, flags churn risk, and finds products bought together.</p>
-      <p><code>Python</code> <code>scikit-learn</code> <code>Pandas</code> <code>Plotly</code> <code>Streamlit</code></p>
-      <a href="https://shopsenseai.streamlit.app"><img src="https://img.shields.io/badge/Live%20demo-334155?style=flat-square&logo=streamlit&logoColor=white" alt="Live demo" /></a>
+      <h3>🏨 <a href="https://github.com/Hiruna01/hotel-booking-intelligence">Hotel Booking Intelligence</a></h3>
+      <p>Predicts a booking's price, cancellation risk and guest type from 119k real bookings, and explains every decision with SHAP.</p>
+      <p><code>Python</code> <code>scikit-learn</code> <code>SHAP</code> <code>Pandas</code> <code>Streamlit</code></p>
+      <a href="https://hotel-booking-intelligence-6obx7fqptmsscngjpbz2pm.streamlit.app/"><img src="https://img.shields.io/badge/Live%20demo-334155?style=flat-square&logo=streamlit&logoColor=white" alt="Live demo" /></a>
     </td>
   </tr>
 </table>
